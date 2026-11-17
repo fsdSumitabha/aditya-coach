@@ -49,6 +49,8 @@ const JOBS = [
   { src: "public/client/client-03-after.jpg", w: PROOF_W },
   { src: "public/client/client-04-before.png", w: PROOF_W, pos: "50% 30%" },
   { src: "public/client/client-04-after.png", w: PROOF_W, pos: "50% 55%" },
+  { src: "public/client/client_05_before.jpg", w: PROOF_W, pos: "50% 58%" },
+  { src: "public/client/client_05_after.jpg", w: PROOF_W },
 ];
 
 /** Same rule as `glTexture()` in lib/transformations.ts. */

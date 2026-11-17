@@ -125,6 +125,26 @@ export const TX_SETS: TxSet[] = [
     },
   },
   {
+    id: "client-05",
+    eyebrow: "CLIENT 05",
+    headline: "No Gym. No Extra Hours. Just a Better Daily System.",
+    href: "/results/no-gym-no-extra-hours-just-a-better-daily-system",
+    linkLabel: "Read his story",
+    before: {
+      kind: "photo",
+      src: "/client/client_05_before.jpg",
+      alt: "Client before rebuilding his daily system.",
+      // Much taller than 3:4 — hold him head to shins inside the well.
+      pos: "50% 58%",
+    },
+    after: {
+      kind: "photo",
+      src: "/client/client_05_after.jpg",
+      alt: "Same client after three months of a better daily system.",
+      // Already 3:4, so the well shows the whole photograph uncropped.
+    },
+  },
+  {
     id: "coach-aditya",
     eyebrow: "THE COACH",
     headline: "This was me. 100kg. Zero confidence.",

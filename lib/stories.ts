@@ -227,6 +227,54 @@ export const stories: ClientStory[] = [
     ],
     disclaimer: DISCLAIMER,
   },
+  {
+    slug: "no-gym-no-extra-hours-just-a-better-daily-system",
+    clientId: "client-05",
+    eyebrow: "CLIENT 05",
+    head: "No Gym. No Extra Hours. Just a Better Daily System.",
+    // [review] Descriptor follows the client-03 pattern. Spelling of the name
+    // "Ranat" is as supplied — confirm it, and his written consent.
+    descriptor: "Client Transformation — Ranat, Chartered Accountant",
+    standfirst:
+      "How a busy Chartered Accountant rebuilt his energy and appearance in 3 months.",
+    seoTitle: "Ranat’s Transformation | Chartered Accountant",
+    metaDescription:
+      "A Chartered Accountant with no time for the gym. We fixed the day he already had — and 12 kg came off in 3 months.",
+    before: {
+      src: `${BASE}/client/client_05_before.jpg`,
+      w: 604,
+      h: 1310,
+      alt: "Ranat before coaching.",
+      // Much taller than 3:4 — hold him head to shins inside the well.
+      pos: "50% 58%",
+    },
+    after: {
+      src: `${BASE}/client/client_05_after.jpg`,
+      w: 1086,
+      h: 1448,
+      alt: "Ranat after three months of coaching.",
+    },
+    blocks: [
+      {
+        label: PROBLEM,
+        body: "Ranat is a Chartered Accountant. His days are built around deadlines, long hours and constant pressure. Meals happened whenever there was a gap, energy dropped by the afternoon, and there was never time left for himself. He knew he wanted to look and feel better. But the gym never fit his schedule, and he didn’t want a plan that only worked on paper.",
+      },
+      {
+        label: CHANGED,
+        body: "So we didn’t add a gym. We fixed the day he already had. A structured morning, fixed eating times, protein at every meal, proper hydration and short walks built into his working day. Small standards, repeated daily. Nothing that took extra hours.",
+      },
+      {
+        // [review] The source carries a placeholder for one more result
+        // (sleep, focus, or fewer afternoon crashes). Left out until Aditya
+        // supplies it — never filled in here.
+        label: RESULT,
+        // The source's stat line (25 cm off the waist) and its closing
+        // takeaway are folded in here to keep the standard three beats.
+        body: "In 3 months, 12 kg came off, 25 cm came off the waist, and his energy now stays steady through the day. The people around him noticed before he did. Most men believe they need more time. Most of the time, they need a better system.",
+      },
+    ],
+    disclaimer: DISCLAIMER,
+  },
 ];
 
 export function getStory(slug: string): ClientStory | undefined {
