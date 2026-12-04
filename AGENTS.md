@@ -6,7 +6,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 # Project — adityakumarupadhyay.com
 
-Personal-brand site and client-acquisition system for Aditya Kumar Upadhyay, a lifestyle and personality coach in Kolkata.
+Personal-brand site and client-acquisition system for Aditya Kumar Upadhyay, a health and personality coach in Kolkata.
 
 ## Binding contracts — read before writing any code
 
@@ -20,10 +20,35 @@ Requirements history, newest first. Later overrules earlier:
 
 ## Positioning — do not drift
 
-- The offer is **Complete Lifestyle & Personality Transformation for Men**. Not gym plans, not diet plans, not motivation.
-- Lifestyle and personality are **one system**, never two separate services. Copy must connect them explicitly.
+- The offer is **Complete Health & Personality Transformation for Men**. Not gym plans, not diet plans, not motivation.
+- Health and personality are **one system**, never two separate services. Copy must connect them explicitly.
 - Audience is men. Write to one male reader, second person.
 - Transformation chain, in this order: Body → Health → Energy → Mindset → Confidence → Presence → Personality.
+
+## Health, not lifestyle
+
+**Decided 4 Dec 2026 (Karthik).** The audience does not recognise Aditya by the
+word "lifestyle". He is a **health coach**. This overrides "lifestyle" wording in
+every earlier brief.
+
+- **"Lifestyle" stays only where a service is being sold:** Lifestyle Coaching and
+  what it covers (/coaching, /pricing, the programme cards, the goal options on
+  /book and /landing-page), and the Lifestyle and Complete Lifestyle written plans.
+- **Everything else says "Health":** his title, page copy, metadata, schema, emails,
+  share images, the first layer of the method, and the Blueprint in both editions.
+  `[review]` The method layer and the Blueprint names are our reading of the rule,
+  not confirmed one by one.
+- **URLs, ids and filenames keep the old word.** `/tools/the-lifestyle-blueprint`,
+  `/coaching#lifestyle`, the blog slug and `lifestyle-blueprint.pdf` may already be
+  shared or indexed. Renaming one needs a redirect.
+- **He is a health coach, not a doctor.** The disclaimers on /method, the calculator,
+  /coaching, /terms and /privacy say so. "Health" copy never promises a medical
+  result, and never claims one for a client.
+- The Starter Edition is written twice: `components/tools/blueprint/content.ts` (the
+  web reader) and `public/downloads/lifestyle-blueprint.pdf` (the emailed file).
+  Change both together.
+- The tagline artwork comes from `design/aku-lockup-master.jpg`. The older
+  `design/aku_logo-master.svg` still reads "LIFESTYLE" — never cut a tagline from it.
 
 ## Voice — confident and authoritative
 
@@ -57,7 +82,7 @@ Never present five equal options. The homepage has **one dominant path**: unders
 
 - `Start Here`
 - `Start Your Transformation` — homepage primary
-- `Get the Free Lifestyle Blueprint` — homepage secondary
+- `Get the Free Health Blueprint` — homepage secondary
 - `Book a Consultation` / `Book Your Consultation`
 - `Apply for Coaching`
 - `Chat on WhatsApp`
@@ -66,7 +91,7 @@ No other button labels. If a genuinely new action is needed, ask.
 
 ## The method — four phases, always this order
 
-1. **Lifestyle** — sleep, habits, energy, health, stress, daily structure
+1. **Health** — sleep, habits, energy, stress, daily structure
 2. **Body** — nutrition, fat loss, muscle gain, training
 3. **Presence** — body language, confidence, communication, social skills
 4. **Personality** — style, grooming, mindset, emotional intelligence, discipline
@@ -104,7 +129,7 @@ hardcoded in JSX:
 
 1. The fee credited as an instant discount on the program price
 2. An instant gift card, handed over at the end of the call
-3. The Complete Lifestyle Blueprint, free
+3. The Complete Health Blueprint, free
 
 The gift card has no stated value or issuer yet — do not invent one.
 
@@ -142,15 +167,16 @@ smaller, wrong number. Every version of this copy must get that right.
 Hard requirement, and a change from the earlier build.
 
 - Email is captured **before** the file is delivered. No direct or instant download links.
-- Resources: Lifestyle Blueprint Starter Edition, Fat Loss Training Split,
+- Resources: Health Blueprint Starter Edition, Fat Loss Training Split,
   Personality Audit.
-- **Naming, confirmed 10 Sep 2026 (Karthik, relaying Aditya).** The free,
-  email-gated download is **The Lifestyle Blueprint Starter Edition**. The full
-  framework handed over after the Transformation Audit is **The Complete
-  Lifestyle Blueprint**. Never write a bare "The Lifestyle Blueprint" for
-  either — it no longer names one thing. The locked CTA labels
-  (`Get the Free Lifestyle Blueprint`, footer `Free Lifestyle Blueprint`,
-  `Get My Free Blueprint`) are the deliberate exception and stay as written.
+- **Naming.** Two editions since 10 Sep 2026 (Karthik, relaying Aditya), both
+  renamed from "Lifestyle" to "Health" on 4 Dec 2026. The free, email-gated
+  download is **The Health Blueprint Starter Edition**. The full framework handed
+  over after the Transformation Audit is **The Complete Health Blueprint**. Never
+  write a bare "The Health Blueprint" for either — it does not name one thing. The
+  locked CTA labels (`Get the Free Health Blueprint`, footer
+  `Free Health Blueprint`, `Get My Free Blueprint`) are the deliberate exception
+  and stay as written.
 - Each resource gets its own landing page with its own capture form.
 - `sendToEmailProvider` in `lib/config.ts` is currently a no-op stub. Emails are collected and discarded. This must be wired to a real provider before launch — the whole lead system depends on it.
 
@@ -158,7 +184,7 @@ Hard requirement, and a change from the earlier build.
 
 A prominent section that routes by goal:
 
-- health & lifestyle → Lifestyle Blueprint Starter Edition
+- health & daily habits → Health Blueprint Starter Edition
 - fat loss & physique → Fat Loss Training Split
 - personality & presence → Personality Audit
 - complete guidance → Discovery Consultation
@@ -200,6 +226,7 @@ More resources, products, courses, blog posts, assessments and email sequences a
 
 - Never write ₹2,000 or ₹500 — the price is ₹999, and only via `CONSULT_PRICE`
 - Never write "50% of what you paid" — the refund is 50% of the full quoted program price, and never applies to the audit fee
+- Never call him a lifestyle coach — "Lifestyle" only names the services he sells
 - Never invent a testimonial, client name, result, or statistic
 - Never publish a client photo or screenshot without confirmed consent
 - Never use a button label outside the CTA vocabulary above

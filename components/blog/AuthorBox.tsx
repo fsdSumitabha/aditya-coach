@@ -29,7 +29,7 @@ export default function AuthorBox() {
         </p>
         <p className="type-body mt-3 text-secondary">
           {
-            "Rebuilt himself from 100kg with zero confidence to coaching some of Kolkata's most successful men. Lifestyle first. Always."
+            "Rebuilt himself from 100kg with zero confidence to coaching some of Kolkata's most successful men. Health first. Always."
           }{" "}
           {/* [review] */}
         </p>

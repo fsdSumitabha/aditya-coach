@@ -31,7 +31,7 @@ const COLUMNS: {
   { 
     heading: "Resources",
     links: [
-      { label: "Free Lifestyle Blueprint", href: "/tools" },
+      { label: "Free Health Blueprint", href: "/tools" },
       { label: "Blogs", href: "/blog" },
     ],
   },
@@ -127,7 +127,7 @@ export default function Footer() {
             Kolkata, coaching worldwide online.
           </p>
           <p className="type-caption text-muted max-w-3xl">
-                Aditya provides evidence-informed coaching across lifestyle, fitness, 
+                Aditya provides evidence-informed coaching across health, fitness, 
                 nutrition and personal development. Guidance is tailored to the individual
                 and designed to support better health, body composition, energy,
                 recovery and overall performance. Coaching does not replace medical diagnosis or treatment;

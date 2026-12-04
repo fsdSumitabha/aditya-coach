@@ -143,13 +143,13 @@ export default function StaticFallback() {
             Book Your Transformation Audit &mdash; {LEGAL.CONSULT_PRICE}
           </Link>
           <Link href="/tools#blueprint" className="btn-outline">
-            Get the Free Lifestyle Blueprint
+            Get the Free Health Blueprint
           </Link>
         </div>
       </section>
 
       <Marquee
-        items={["Body", "Lifestyle", "Mindset", "Personality", "Presence"]}
+        items={["Body", "Health", "Mindset", "Personality", "Presence"]}
         speedS={30}
         className="border-y border-[rgba(201,162,75,0.14)] py-4"
       />

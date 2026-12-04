@@ -71,7 +71,7 @@ export default function WhoThisIsFor() {
                     <Reveal delayMs={150} className="reveal-blur mt-8">
                         <p className="type-lead text-primary leading-[1.7]">
                             I help men get that back. Not with a crash diet. Not with a
-                            supplement stack. With a complete lifestyle redesign that lasts
+                            supplement stack. With a complete health rebuild that lasts
                             for the rest of their life.
                         </p>
                         <div className="mt-12">

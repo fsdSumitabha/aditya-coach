@@ -149,12 +149,13 @@ export default function Overlay() {
                 style={copyStyle}
                 /* PHONE SIZING IS A LINE-COUNT PROBLEM, NOT A FONT-SIZE ONE.
                    Both of these ran to THREE lines on a 390px screen, and the
-                   measure is what put them there: at 22ch, "Body. Lifestyle.
-                   Mindset. Personality. Presence." cannot fit in two however
-                   small the type gets, because a ch measure shrinks with the
-                   font. So the phone branch drops a step in size AND opens the
-                   measure — 22ch to 30ch, 26ch to 32ch — which takes both to
-                   two lines and saves ~45px and ~31px of the scene each.
+                   measure is what put them there: at 22ch, the five-word title
+                   (which read "Lifestyle", not "Health", when this was measured)
+                   could not fit in two however small the type got, because a ch
+                   measure shrinks with the font. So the phone branch drops a
+                   step in size AND opens the measure — 22ch to 30ch, 26ch to
+                   32ch — which takes both to two lines and saves ~45px and
+                   ~31px of the scene each.
                    His words are untouched; only the box around them moved. */
                 className={`font-display mt-2 font-medium tracking-[-0.015em] text-[#f4f1ea] [text-shadow:0_2px_24px_rgba(8,8,10,0.9)] sm:mt-3 ${
                   chapter.id === "decision"

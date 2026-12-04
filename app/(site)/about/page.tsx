@@ -95,7 +95,7 @@ const aboutPersonJsonLd = {
     address: KOLKATA_ADDRESS,
   },
   knowsAbout: [
-    "lifestyle transformation",
+    "men's health",
     "men's fitness",
     "nutrition coaching",
     "habit change",
@@ -107,10 +107,10 @@ const coachingServiceJsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": `${SITE_ORIGIN}/about#service`,
-  name: "Men's Lifestyle Transformation Coaching",
-  serviceType: "Lifestyle coaching for men",
+  name: "Men's Health Transformation Coaching",
+  serviceType: "Health coaching for men",
   description:
-    "Lifestyle-first transformation coaching for men — lifestyle, nutrition, supplements and medical guidance, built in the right order. Based in Kolkata, delivered online worldwide.",
+    "Health-first transformation coaching for men — daily habits, nutrition, supplements and medical guidance, built in the right order. Based in Kolkata, delivered online worldwide.",
   provider: { "@id": `${SITE_ORIGIN}/#person` },
   areaServed: "Worldwide",
   url: `${SITE_ORIGIN}/about`,

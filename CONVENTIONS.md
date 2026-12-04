@@ -87,7 +87,7 @@ import CountUp from "@/components/CountUp";
 
 import PlaceholderImage from "@/components/PlaceholderImage";
 // <PlaceholderImage label="HERO PORTRAIT" w={720} h={900}
-//    alt="Aditya Kumar Upadhyay, men's lifestyle coach, Kolkata"
+//    alt="Aditya Kumar Upadhyay, men's health coach, Kolkata"
 //    variant="portrait"|"photo"|"cover"|"square" className style />
 // Renders a branded inline-SVG placeholder with the TODO label. Zero CLS.
 

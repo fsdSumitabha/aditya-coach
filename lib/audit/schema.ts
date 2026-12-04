@@ -191,7 +191,7 @@ export const AUDIT_STEPS: readonly AuditStep[] = [
           "Better Energy",
           "Confidence",
           "Personality Development",
-          "Lifestyle Improvement",
+          "Better Habits",
           "Better Sleep",
           "Better Nutrition",
           "Better Discipline",
@@ -249,7 +249,7 @@ export const AUDIT_STEPS: readonly AuditStep[] = [
   {
     n: 4,
     eyebrow: "Section 04",
-    title: "Lifestyle Audit",
+    title: "Health Audit",
     icon: "clock",
     fields: [
       {
@@ -426,7 +426,7 @@ export const AUDIT_STEPS: readonly AuditStep[] = [
   {
     n: 9,
     eyebrow: "Section 09",
-    title: "Personality & Lifestyle",
+    title: "Personality & Presence",
     icon: "diamond",
     fields: [
       { kind: "callout", text: "This is where your program becomes different." },

@@ -61,8 +61,8 @@ export default function PricingPage() {
         1. Transformation Audit — {LEGAL.CONSULT_PRICE}
       </h2>
       <p>
-        45 minutes, one-to-one, online over WhatsApp. We audit your lifestyle,
-        health, fitness and habits, and you leave knowing what to fix first.
+        45 minutes, one-to-one, online over WhatsApp. We audit your health,
+        fitness and habits, and you leave knowing what to fix first.
       </p>
       <p>
         <strong>
@@ -130,7 +130,7 @@ export default function PricingPage() {
         4. Free resources
       </h2>
       <p>
-        The Lifestyle Blueprint Starter Edition, the Fat Loss Training Split,
+        The Health Blueprint Starter Edition, the Fat Loss Training Split,
         the Personality Audit Blueprint and the calorie calculator on{" "}
         <Link href="/tools">Tools</Link> cost nothing. You give an email
         address, the file is sent to it. No card, no charge, ever.

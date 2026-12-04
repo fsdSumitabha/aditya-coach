@@ -21,7 +21,7 @@ import { SITE_ORIGIN, pageMetadata } from "@/lib/site";
 const base = pageMetadata({
   title: "Transformations | Real Men, Real Results, Kolkata",
   description:
-    "No filters. No shortcuts. Real transformations from men who fixed the lifestyle first and let the body follow. See the results.",
+    "No filters. No shortcuts. Real transformations from men who fixed their health first and let the body follow. See the results.",
   path: "/results",
   ogImage: OG_IMAGE, // TODO: swap to the featured AFTER shot, 1200×630 safe crop
 });
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     ...(base.openGraph ?? {}),
     title: "Real Men. Real Results. | Aditya Kumar Upadhyay",
     description:
-      "Real transformations from men who fixed the lifestyle first and let the body follow.",
+      "Real transformations from men who fixed their health first and let the body follow.",
   },
 };
 
@@ -125,8 +125,8 @@ const TRANSFORMATIONS: Transformation[] = [
     stat: "100kg → rebuilt", /* [review] short factual tag, optional */
     before: IMG.t1_before,
     after: IMG.t1_after,
-    beforeAlt: "Aditya at 100kg before rebuilding his lifestyle.", /* [review] */
-    afterAlt: "Aditya after his own lifestyle transformation.", /* [review] */
+    beforeAlt: "Aditya at 100kg before rebuilding his health.", /* [review] */
+    afterAlt: "Aditya after his own health transformation.", /* [review] */
     quote:
       "This was me. 100kg. Zero confidence. The decision to change was the hardest part. Everything else followed.",
     attribution: "— Aditya", // his own words about himself
@@ -141,10 +141,10 @@ const TRANSFORMATIONS: Transformation[] = [
     stat: "", // optional
     before: IMG.t2_before,
     after: IMG.t2_after,
-    beforeAlt: "Client before beginning lifestyle coaching.", /* [review] */
-    afterAlt: "Same client after a full lifestyle transformation.", /* [review] */
+    beforeAlt: "Client before beginning health coaching.", /* [review] */
+    afterAlt: "Same client after health coaching.", /* [review] */
     quote:
-      "He did not come to me to lose weight. He came because he did not recognize himself anymore. We did not just change his body. We changed his entire lifestyle.",
+      "He did not come to me to lose weight. He came because he did not recognize himself anymore. We did not just change his body. We put his health first.", /* [review] last line reworded 4 Dec 2026 */
     attribution: "— Aditya, on a client", /* [review] coach narration */
     // NOTE: renders the /client/client-01-* photographs, i.e. the set
     // <TransformationStage> labels CLIENT 01. His story is published.
@@ -159,10 +159,10 @@ const TRANSFORMATIONS: Transformation[] = [
     stat: "",
     before: IMG.t3_before,
     after: IMG.t3_after,
-    beforeAlt: "Client before fixing his daily lifestyle.", /* [review] */
-    afterAlt: "Same client after the lifestyle came first.", /* [review] */
+    beforeAlt: "Client before fixing his daily habits.", /* [review] */
+    afterAlt: "Same client after his health came first.", /* [review] */
     quote:
-      "The weight was never the problem. The lifestyle was. Fix that — and the body follows.",
+      "The weight was never the problem. Health was. Fix that — and the body follows.", /* [review] reworded 4 Dec 2026 */
     attribution: "— Aditya, on a client", /* [review] */
     // NOTE: this entry renders the /client/client-02-* photographs, i.e. the
     // set <TransformationStage> labels CLIENT 02. Its story is published.

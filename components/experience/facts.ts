@@ -80,8 +80,8 @@ export const FACTS: Record<string, Fact> = {
   // ---- THE COMPLETE REBUILD (his framework, §6 — step lines verbatim) ----
   "order-1": {
     id: "order-1",
-    eyebrow: "Step 01 · Lifestyle",
-    title: "LIFESTYLE",
+    eyebrow: "Step 01 · Health",
+    title: "HEALTH",
     body: "Fix how you live. Sleep, waking, daily habits, stress, recovery — the layer everything else is built on." /* first line verbatim §6; expansion [review] */,
     cta: { label: "See the full method →", href: "/method" },
     cam: [3.0, 0.9, -31.0],
@@ -126,8 +126,8 @@ export const FACTS: Record<string, Fact> = {
   "proof-client": {
     id: "proof-client",
     eyebrow: "Client transformation",
-    title: "He changed his entire lifestyle.",
-    body: "He did not come to me to lose weight. He came because he did not recognize himself anymore. We did not just change his body. We changed his entire lifestyle.",
+    title: "He put his health first." /* [review] */,
+    body: "He did not come to me to lose weight. He came because he did not recognize himself anymore. We did not just change his body. We put his health first." /* [review] last line reworded 4 Dec 2026, was "We changed his entire lifestyle." */,
     attribution:
       "— Client transformation · Individual results vary. These reflect real clients, not typical or guaranteed outcomes.",
     cta: { label: "See all transformations →", href: "/results" },
@@ -138,7 +138,7 @@ export const FACTS: Record<string, Fact> = {
     id: "proof-truth",
     eyebrow: "The truth",
     title: "The weight was never the problem.",
-    body: "The weight was never the problem. The lifestyle was. Fix that — and the body follows.",
+    body: "The weight was never the problem. Health was. Fix that — and the body follows." /* [review] was "The lifestyle was.", 4 Dec 2026 */,
     attribution: "— Aditya",
     cta: { label: "See all transformations →", href: "/results" },
     cam: [3.2, 1.9, -13.4],
@@ -152,7 +152,7 @@ export const FACTS: Record<string, Fact> = {
     id: "offer-audit",
     eyebrow: `Transformation Audit · ${LEGAL.CONSULT_PRICE} · 45 minutes · online via WhatsApp`,
     title: "Transformation Audit",
-    body: "We analyse your lifestyle, health, fitness, nutrition, energy, habits, confidence and presence — and identify what is actually holding you back and what needs to be fixed first." /* [review] built from §9 */,
+    body: "We analyse your health, fitness, nutrition, energy, habits, confidence and presence — and identify what is actually holding you back and what needs to be fixed first." /* [review] built from §9 */,
     cta: { label: "Book Your Transformation Audit", href: "/book" },
     cam: [0, 1.9, -48.4],
     look: [0, 1.5, -52],
@@ -186,9 +186,9 @@ export const FACTS: Record<string, Fact> = {
   },
   blueprint: {
     id: "blueprint",
-    eyebrow: "Free download · The Lifestyle Blueprint Starter Edition",
-    title: "The Lifestyle Blueprint Starter Edition",
-    body: "10 lifestyle changes that rebuild a man completely — body, mind and hormones. Start tonight.",
+    eyebrow: "Free download · The Health Blueprint Starter Edition",
+    title: "The Health Blueprint Starter Edition",
+    body: "10 health changes that rebuild a man completely — body, mind and hormones. Start tonight.",
     cta: { label: "Get My Free Blueprint", href: "/tools#blueprint" },
     cam: [-1.2, 1.5, -45.2],
     look: [-1.6, 1.0, -48],
@@ -266,7 +266,7 @@ export const OFFERS: { pillars: Offer[] } = {
 
 // ---- THE COMPLETE REBUILD — the five slabs that stack (his framework, §6) --
 // `w` and `d` are the slab's width and depth in world units, not copy: they
-// taper so the stack reads as a pyramid with lifestyle carrying everything.
+// taper so the stack reads as a pyramid with health carrying everything.
 //
 // The taper is 0.45 per layer, not the 0.6 it used to be. PERFORMANCE is the
 // longest word in the set and it sits on the second-narrowest slab, so a
@@ -276,7 +276,7 @@ export const OFFERS: { pillars: Offer[] } = {
 // If a longer word than PERFORMANCE (11 characters) is ever added here,
 // widen from the top down rather than letting faceLayout shrink it.
 export const REBUILD_STEPS = [
-  { id: "order-1", num: "01", label: "LIFESTYLE", w: 4.0, d: 2.6 },
+  { id: "order-1", num: "01", label: "HEALTH", w: 4.0, d: 2.6 },
   { id: "order-2", num: "02", label: "BODY", w: 3.55, d: 2.35 },
   { id: "order-3", num: "03", label: "NUTRITION", w: 3.1, d: 2.1 },
   { id: "order-4", num: "04", label: "PERFORMANCE", w: 2.65, d: 1.85 },
@@ -309,7 +309,7 @@ export const OVERLAY_CTAS = {
     href: "/tools#blueprint",
     // Rendered under the button on the closing chapter, where the free
     // resource is now the second action. [review]
-    note: "The Lifestyle Blueprint Starter Edition. Sent to your inbox, free.",
+    note: "The Health Blueprint Starter Edition. Sent to your inbox, free.",
   },
   // The label stays inside the CTA vocabulary in AGENTS.md; the note under it
   // is what tells a visitor the page goes into detail, rather than inventing a
@@ -364,7 +364,7 @@ export const CHAPTERS: Chapter[] = [
     id: "order",
     range: [0.36, 0.53] as const,
     eyebrow: "THE COMPLETE REBUILD" /* his framework name, §6 */,
-    title: "Body. Lifestyle. Mindset. Personality. Presence." /* his five words, §16 */,
+    title: "Body. Health. Mindset. Personality. Presence." /* his five words, §16; "Lifestyle" became "Health" 4 Dec 2026 */,
     sub: "The rebuild assembles in the right order. Touch a layer to read it." /* [review] */,
   },
   {

@@ -57,18 +57,18 @@ export const TX_SETS: TxSet[] = [
     before: {
       kind: "photo",
       src: "/client/client-01-before.jpg",
-      alt: "Client before beginning lifestyle coaching.",
+      alt: "Client before beginning health coaching.",
     },
     after: {
       kind: "photo",
       src: "/client/client-01-after.jpg",
-      alt: "Same client after a full lifestyle transformation.",
+      alt: "Same client after health coaching.",
     },
   },
   {
     id: "client-02",
     eyebrow: "CLIENT 02",
-    headline: "The weight was never the problem. The lifestyle was.",
+    headline: "The weight was never the problem. Health was." /* [review] */,
     // His story is published — the headline reads through to it rather than to
     // the generic coaching page. See lib/stories.ts.
     href: "/results/success-had-already-found-him-presence-hadnt",
@@ -76,12 +76,12 @@ export const TX_SETS: TxSet[] = [
     before: {
       kind: "photo",
       src: "/client/client-02-before.jpg",
-      alt: "Client before fixing his daily lifestyle.",
+      alt: "Client before fixing his daily habits.",
     },
     after: {
       kind: "photo",
       src: "/client/client-02-after.jpg",
-      alt: "Same client after the lifestyle came first.",
+      alt: "Same client after his health came first.",
     },
   },
   {
@@ -153,12 +153,12 @@ export const TX_SETS: TxSet[] = [
     before: {
       kind: "photo",
       src: "/aditya/before/before_transformation.png",
-      alt: "Aditya at 100kg before rebuilding his lifestyle.",
+      alt: "Aditya at 100kg before rebuilding his health.",
     },
     after: {
       kind: "photo",
       src: "/aditya/after/after_transformation.jpg",
-      alt: "Aditya after his own lifestyle transformation.",
+      alt: "Aditya after his own health transformation.",
     },
   },
 ];

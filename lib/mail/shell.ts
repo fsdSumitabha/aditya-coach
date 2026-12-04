@@ -13,7 +13,7 @@ import { IG_URL } from "@/lib/config";
 
 const BRAND = {
   name: "Aditya Kumar Upadhyay",
-  tagline: "Men's Lifestyle & Personality Coach · Kolkata",
+  tagline: "Men's Health & Personality Coach · Kolkata",
   site: SITE_ORIGIN,
   ig: IG_URL,
 };

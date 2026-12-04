@@ -178,7 +178,7 @@ export default function HowMuchToEat() {
         />
         <p className="type-small text-muted">
           {/* [review] — secondary link per B1.5: calculator posts also offer the Blueprint */}
-          Want the lifestyle layer too?{" "}
+          Want the health layer too?{" "}
           <Link href="/tools#blueprint">Get the free Blueprint</Link> — 10
           changes that rebuild a man completely. Start tonight.
         </p>
@@ -255,7 +255,7 @@ export default function HowMuchToEat() {
         <p className="type-small text-muted">
           {/* [review] — bridge line into /book so the post closes on both funnel paths */}
           And if you want the full plan built around your numbers — food,
-          lifestyle, the whole order of change —{" "}
+          health, the whole order of change —{" "}
           <Link href="/book">book a consultation</Link>. Same starting
           framework. Built around you.
         </p>

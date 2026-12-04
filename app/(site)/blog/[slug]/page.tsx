@@ -26,9 +26,9 @@ export function generateStaticParams() {
 const POST_KEYWORDS: Record<string, string[]> = {
   "lifestyle-first-why-most-diets-fail-men": [
     "why diets fail for men",
-    "fix lifestyle first",
+    "fix your health first",
     "right order of change",
-    "lifestyle before diet",
+    "health before diet",
     "sustainable weight loss for men",
     "men's transformation Kolkata",
   ],
@@ -46,7 +46,7 @@ const POST_KEYWORDS: Record<string, string[]> = {
     "better sleep for men",
     "discipline over motivation",
     "midlife confidence",
-    "men's lifestyle coach Kolkata",
+    "men's health coach Kolkata",
   ],
 };
 
@@ -72,7 +72,7 @@ const authorPerson = {
     addressCountry: "IN",
   },
   description:
-    "Men's lifestyle coach based in Kolkata, coaching men worldwide online.",
+    "Men's health coach based in Kolkata, coaching men worldwide online.",
 };
 
 function formatDate(iso: string): string {

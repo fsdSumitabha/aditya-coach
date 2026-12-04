@@ -179,7 +179,7 @@ export default function StoryHero() {
           <div className="order-1 mx-auto w-full max-w-[280px] nav:order-2 nav:mx-0 nav:max-w-[360px] nav:justify-self-end">
             <FramedPortrait
               img={IMG_STORY_PORTRAIT}
-              alt="Aditya Kumar Upadhyay, men's lifestyle coach, Kolkata — present-day portrait, composed and direct to camera"
+              alt="Aditya Kumar Upadhyay, men's health coach, Kolkata — present-day portrait, composed and direct to camera"
             />
             <FadeIn
               as="p"

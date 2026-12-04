@@ -66,9 +66,9 @@ const serviceSchema = {
   "@type": "Service",
   "@id": `${SITE_ORIGIN}/landing-page#service`,
   name: "Transformation Audit",
-  serviceType: "Men's lifestyle and personality assessment",
+  serviceType: "Men's health and personality assessment",
   description:
-    "A private one-to-one Transformation Audit with men's lifestyle coach Aditya Kumar Upadhyay — an assessment of where you are, what is actually holding you back, and the three priorities to address first.",
+    "A private one-to-one Transformation Audit with men's health coach Aditya Kumar Upadhyay — an assessment of where you are, what is actually holding you back, and the three priorities to address first.",
   url: `${SITE_ORIGIN}/landing-page`,
   provider: { "@id": `${SITE_ORIGIN}/#business` },
   areaServed: "Worldwide",

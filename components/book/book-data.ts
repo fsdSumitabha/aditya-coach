@@ -39,7 +39,7 @@ export const AUDIT_STAGES: {
   {
     glyph: "assess",
     title: "Assess your current situation",
-    body: "Lifestyle, health, energy, training, food, confidence, presence. All of it, honestly." /* [review] */,
+    body: "Health, energy, training, food, confidence, presence. All of it, honestly." /* [review] */,
   },
   {
     glyph: "gaps",
@@ -65,7 +65,7 @@ export const AUDIT_STAGES: {
  * payment block in BookingFlow states both, next to the credit.
  */
 export const WHAT_YOU_GET = [
-  "Full analysis of your lifestyle, health and fitness" /* [review] */,
+  "Full analysis of your health, habits and fitness" /* [review] */,
   "What is actually holding you back — named, not guessed at" /* [review] */,
   "The exact order to fix it in" /* [review] */,
   CONSULT_INCLUDES.CREDIT,
@@ -123,7 +123,7 @@ export const BOOK_FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What do I receive?",
-    a: "The session itself, a personal evaluation, a clear recommendation of your path, the Complete Lifestyle Blueprint, and the gift card at the end of the call." /* [review] */,
+    a: "The session itself, a personal evaluation, a clear recommendation of your path, the Complete Health Blueprint, and the gift card at the end of the call." /* [review] */,
   },
   {
     q: "What if I don't continue with coaching?",

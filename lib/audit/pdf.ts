@@ -621,7 +621,7 @@ function coverPage(
     tracking: 2.2,
   });
   doc.gap(20);
-  doc.paragraph("Lifestyle & Personality Transformation Audit", {
+  doc.paragraph("Health & Personality Transformation Audit", {
     font: "b",
     size: 27,
     color: INK,

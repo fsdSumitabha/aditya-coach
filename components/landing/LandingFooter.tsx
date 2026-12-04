@@ -47,7 +47,7 @@ export default function LandingFooter() {
           </p>
           {/* Health / coaching disclaimer — same wording as the site footer. */}
           <p className="type-caption text-muted max-w-3xl">
-                Aditya provides evidence-informed coaching across lifestyle, fitness,
+                Aditya provides evidence-informed coaching across health, fitness,
                 nutrition and personal development. Guidance is tailored to the individual
                 and designed to support better health, body composition, energy,
                 recovery and overall performance. Coaching does not replace medical diagnosis or treatment;

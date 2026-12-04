@@ -10,6 +10,10 @@ import { LEGAL } from "@/lib/legal";
  * (brief §11 P2 — "keep typography consistent with the main site"), so the
  * words are the brief's and the case is the site's.
  *
+ * One exception, at the owner's instruction (4 Dec 2026): the brief's
+ * "Lifestyle" reads "Health" everywhere on this page except in the names of
+ * the coaching programmes. See "Health, not lifestyle" in AGENTS.md.
+ *
  * THREE HARD RULES THIS FILE ENFORCES:
  *   1. NO DURATION. Every public reference to "45 minutes" is gone, and is not
  *      replaced by "60 minutes" or "1 hour". This page sells diagnosis and
@@ -60,8 +64,8 @@ export const LEAVE_WITH: { title: string; body: string }[] = [
     body: "Know what needs attention first instead of trying to fix everything.",
   },
   {
-    title: "The Complete Lifestyle Blueprint",
-    body: "My full lifestyle framework, provided after your Audit to help you implement the foundations we discuss.",
+    title: "The Complete Health Blueprint",
+    body: "My full health framework, provided after your Audit to help you implement the foundations we discuss.",
   },
 ];
 
@@ -85,7 +89,7 @@ export const WHO_FOR = [
 export const ASSESS_HEADING = "We look at the whole picture.";
 
 export const ASSESS: { title: string; body: string }[] = [
-  { title: "Lifestyle", body: "Sleep, routine, habits, energy and stress." },
+  { title: "Health", body: "Sleep, routine, habits, energy and stress." },
   { title: "Body", body: "Training, movement, fitness and physical goals." },
   { title: "Nutrition", body: "Eating structure, food choices and consistency." },
   {
@@ -137,7 +141,7 @@ export const HOW_STEPS: { num: string; title: string; body: string }[] = [
   {
     num: "04",
     title: "Receive your direction",
-    body: "You receive your key priorities and Complete Lifestyle Blueprint, along with a clear recommendation for your next step. There is no obligation to continue.",
+    body: "You receive your key priorities and Complete Health Blueprint, along with a clear recommendation for your next step. There is no obligation to continue.",
   },
 ];
 
@@ -201,7 +205,7 @@ export const LANDING_FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Will I receive a plan?",
-    a: "You will receive your key priorities and the Complete Lifestyle Blueprint. The Audit is designed to give you direction; full personalised implementation is part of private coaching.",
+    a: "You will receive your key priorities and the Complete Health Blueprint. The Audit is designed to give you direction; full personalised implementation is part of private coaching.",
   }
 ];
 

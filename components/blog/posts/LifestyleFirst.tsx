@@ -3,7 +3,7 @@ import Reveal from "@/components/Reveal";
 import MidCta from "@/components/blog/MidCta";
 
 /*
- * Post 1 — "Fix Your Lifestyle First: Why Most Diets Fail Men."
+ * Post 1 — "Fix Your Health First: Why Most Diets Fail Men."
  * (slug: lifestyle-first-why-most-diets-fail-men)
  *
  * Article inner content ONLY — the /blog/[slug] template owns the h1, cover,
@@ -63,7 +63,7 @@ export default function LifestyleFirst() {
         </p>
         <ol>
           <li>
-            <strong>Lifestyle.</strong> Sleep, wake time, movement, daily
+            <strong>Health.</strong> Sleep, wake time, movement, daily
             habits. The foundation.
           </li>
           <li>
@@ -85,19 +85,19 @@ export default function LifestyleFirst() {
           <Link href="/method">the full method here</Link> — but the short
           version is this:
         </p>
-        {/* Pull-quote — VERBATIM per spec */}
+        {/* Pull-quote — was "The lifestyle was." until 4 Dec 2026 [review] */}
         <blockquote>
-          The weight was never the problem. The lifestyle was. Fix that — and
-          the body follows.
+          The weight was never the problem. Health was. Fix that — and the body
+          follows.
         </blockquote>
       </Reveal>
 
       <Reveal as="section" className="space-y-[1.1em]">
         <h2 id="what-lifestyle-first-actually-means">
-          What &ldquo;lifestyle first&rdquo; actually means
+          What &ldquo;health first&rdquo; actually means
         </h2>
         <p>
-          Lifestyle sounds vague. It isn&apos;t. It is four measurable things:
+          Health sounds vague. It isn&apos;t. It is four measurable things:
           When you wake up. How you sleep. How much you move. Your daily
           habits.
         </p>
@@ -124,10 +124,10 @@ export default function LifestyleFirst() {
         <p>
           I&apos;ve put the entire first layer into one free download —{" "}
           <Link href="/tools#blueprint">
-            the Lifestyle Blueprint Starter Edition
+            the Health Blueprint Starter Edition
           </Link>
           : 10
-          lifestyle changes that rebuild a man completely — body, mind and
+          health changes that rebuild a man completely — body, mind and
           hormones. Start tonight.
         </p>
         <p>I won&apos;t dump all ten here. But a taste:</p>
@@ -156,7 +156,7 @@ export default function LifestyleFirst() {
       <Reveal>
         <MidCta
           heading="Want all ten?" /* [review] */
-          body="10 lifestyle changes that rebuild a man completely. Start tonight."
+          body="10 health changes that rebuild a man completely. Start tonight."
           label="Get My Free Blueprint"
           href="/tools#blueprint"
         />
@@ -216,10 +216,10 @@ export default function LifestyleFirst() {
       <Reveal as="section" className="space-y-[1.1em]">
         <h2 id="when-to-add-nutrition">When to add nutrition</h2>
         <p>So when does the diet start? Later than you think.</p>
-        {/* Step 2 method copy — VERBATIM */}
+        {/* Step 2 method copy — was "your lifestyle is" until 4 Dec 2026 [review] */}
         <p>
-          Only after your lifestyle is stable do we look at what you eat. Not
-          before. Never before. Food changes that actually last.
+          Only after your daily habits are stable do we look at what you eat.
+          Not before. Never before. Food changes that actually last.
         </p>
         <p>
           Stable means the wake time, the sleep window and the daily movement

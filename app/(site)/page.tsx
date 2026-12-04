@@ -19,7 +19,7 @@ import { LEGAL } from "@/lib/legal";
 export const metadata: Metadata = pageMetadata({
   title: "Complete Transformation Coach for Men | Aditya Upadhyay" /* [review] §3 */,
   description:
-    `Become harder to ignore. Complete transformation for men — body, lifestyle, mindset, personality, presence. Kolkata & worldwide. Book a ${LEGAL.CONSULT_PRICE} Transformation Audit.` /* [review] */,
+    `Become harder to ignore. Complete transformation for men — body, health, mindset, personality, presence. Kolkata & worldwide. Book a ${LEGAL.CONSULT_PRICE} Transformation Audit.` /* [review] */,
   path: "/",
 });
 
@@ -31,7 +31,7 @@ const HOME_SCHEMA = [
     "@type": "Service",
     "@id": `${SITE_ORIGIN}/#coaching-service`,
     name: "Complete Transformation Coaching for Men",
-    serviceType: "Lifestyle coaching",
+    serviceType: "Health coaching",
     provider: { "@id": `${SITE_ORIGIN}/#business` },
     areaServed: "Worldwide",
     serviceArea: "Worldwide (online)",
@@ -111,7 +111,7 @@ export default function Home() {
             <Link href="/results">Real Men. Real Results. — transformations</Link>
           </li>
           <li>
-            <Link href="/tools">Free tools — Lifestyle Blueprint Starter Edition, Fat Loss Training Split, Personality Audit Blueprint, calorie calculator</Link>
+            <Link href="/tools">Free tools — Health Blueprint Starter Edition, Fat Loss Training Split, Personality Audit Blueprint, calorie calculator</Link>
           </li>
           <li>
             <Link href="/coaching">Coaching — Transformation Audit {LEGAL.CONSULT_PRICE}, Lifestyle Coaching, Personality &amp; Presence Coaching, Complete Transformation</Link>

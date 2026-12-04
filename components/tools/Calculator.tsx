@@ -359,7 +359,7 @@ export default function Calculator() {
         {/* required one-line disclaimer, directly under the result */}
         <p className="type-caption text-muted text-center mt-4">
           This is a starting estimate, not medical advice — individual needs
-          vary. Aditya is a lifestyle coach, not a doctor or dietitian.
+          vary. Aditya is a health coach, not a doctor or dietitian.
           {/* [review] */}
         </p>
       </div>

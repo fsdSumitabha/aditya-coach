@@ -97,7 +97,7 @@ export default function SleepHabitsDrive() {
         </ul>
         <p>
           Notice something. None of those are fixed by a gym membership. All
-          of them are lifestyle. Which is exactly why we start there.
+          of them come down to health. Which is exactly why we start there.
         </p>
       </Reveal>
 
@@ -135,7 +135,7 @@ export default function SleepHabitsDrive() {
         </ul>
         <p>
           {/* [review] */}
-          This is the &ldquo;lifestyle first&rdquo; order I use with every
+          This is the &ldquo;health first&rdquo; order I use with every
           client:{" "}
           <Link href="/blog/lifestyle-first-why-most-diets-fail-men">
             fix how you live before you fix anything else
@@ -181,7 +181,7 @@ export default function SleepHabitsDrive() {
           starts changing — before you&apos;ve touched a diet or a dumbbell.
           I&apos;ve put the full first layer into{" "}
           <Link href="/tools#blueprint">
-            the free Lifestyle Blueprint Starter Edition
+            the free Health Blueprint Starter Edition
           </Link>{" "}
           —
           10 changes, start tonight.
@@ -193,7 +193,7 @@ export default function SleepHabitsDrive() {
         <MidCta
           eyebrow="One Call" /* [review] */
           heading="Stop guessing. Get the full picture." /* [review] */
-          body="We map your lifestyle, health and goals. You leave with complete clarity."
+          body="We map your health, habits and goals. You leave with complete clarity."
           label="Book Your Transformation Audit"
           href="/book"
         />

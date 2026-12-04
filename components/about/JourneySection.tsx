@@ -77,7 +77,7 @@ export default function JourneySection() {
         <div className="mt-12 max-w-[62ch] nav:mt-16">
           <Reveal as="p" index={0} className="reveal-blur type-body text-secondary leading-[1.8]">
             For the past eight years — every method, every protocol, every
-            lifestyle change, every training principle, every mindset shift —
+            health habit, every training principle, every mindset shift —
             has been tested on my own body and my own life before it ever
             reached a single client.
           </Reveal>

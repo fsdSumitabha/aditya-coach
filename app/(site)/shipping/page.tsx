@@ -78,7 +78,7 @@ export default function ShippingPage() {
         </li>
         <li>
           <strong>
-            The Lifestyle Blueprint Starter Edition and other free resources.
+            The Health Blueprint Starter Edition and other free resources.
           </strong>{" "}
           Delivered as a file to the email address you enter on the form,
           straight after you submit it. Check your spam and promotions folders
@@ -133,7 +133,7 @@ export default function ShippingPage() {
             </tr>
             <tr>
               <td className={CELL}>
-                Lifestyle Blueprint Starter Edition / free resources
+                Health Blueprint Starter Edition / free resources
               </td>
               <td className={CELL}>Email to the address you gave</td>
               <td className={CELL}>Immediately after you submit the form</td>

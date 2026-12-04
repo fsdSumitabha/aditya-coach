@@ -1,12 +1,12 @@
 // /method page-scoped swappable assets (BUILD SPEC /method §9).
 // Server-safe module — no "use client". Icons are gold line-icons, inline SVG,
 // decorative (aria-hidden), explicit 48×48 so nothing shifts on load.
-// One icon per layer of THE COMPLETE REBUILD (Lifestyle → Body → Nutrition →
+// One icon per layer of THE COMPLETE REBUILD (Health → Body → Nutrition →
 // Performance → Presence).
 import type { SVGProps } from "react";
 
 // ---- Swappable asset constants (explicit dimensions protect CLS) ----
-export const OG_METHOD_IMG = "/og-method.jpg"; /* TODO: replace — 1200×630, framework title on dark/gold */
+export const OG_METHOD_IMG = "/og-method.jpg"; /* TODO: replace — 1200×630, framework title on dark/gold. Lists the five layers: keep in step with method-steps.ts */
 export const STACK_FALLBACK_IMG = "/images/method-foundation-stack.jpg"; /* TODO (reserved, 900×720): optional photo/illustration of the Foundation Stack — default build uses the inline CSS/SVG stack, this constant is reserved per spec */
 
 function baseProps(props: SVGProps<SVGSVGElement>): SVGProps<SVGSVGElement> {
@@ -24,7 +24,7 @@ function baseProps(props: SVGProps<SVGSVGElement>): SVGProps<SVGSVGElement> {
   };
 }
 
-/** Step 01 — Lifestyle: clock / sunrise (sleep, waking, daily rhythm) */
+/** Step 01 — Health: clock / sunrise (sleep, waking, daily rhythm) */
 export function IconSunrise(props: SVGProps<SVGSVGElement>) {
   return (
     <svg {...baseProps(props)}>
@@ -81,7 +81,7 @@ export function IconPresence(props: SVGProps<SVGSVGElement>) {
 }
 
 // ---- Swappable icon constants (spec: ICON_STEP1…ICON_STEP5) ----
-export const ICON_STEP1 = IconSunrise; // Lifestyle
+export const ICON_STEP1 = IconSunrise; // Health
 export const ICON_STEP2 = IconDumbbell; // Body
 export const ICON_STEP3 = IconPlate; // Nutrition
 export const ICON_STEP4 = IconBolt; // Performance

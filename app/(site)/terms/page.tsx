@@ -97,7 +97,7 @@ export default function TermsPage() {
         2. What you&apos;re getting — coaching, not medical care
       </h2>
       <p>
-        I am a <strong>men&apos;s lifestyle coach</strong>. I am{" "}
+        I am a <strong>men&apos;s health coach</strong>. I am{" "}
         <strong>
           not a doctor, not a registered dietitian, and not a licensed medical
           or mental-health professional.
@@ -105,11 +105,11 @@ export default function TermsPage() {
         Everything I provide — consultations, plans, tools, articles and
         coaching — is{" "}
         <strong>
-          education and general lifestyle guidance only. It is not medical
+          education and general health guidance only. It is not medical
           advice, diagnosis or treatment.
         </strong>{" "}
         Always consult a qualified physician before starting or changing any
-        diet, exercise, supplement or lifestyle program, especially if you have
+        diet, exercise, supplement or health program, especially if you have
         a medical condition, take medication, or are unsure whether something is
         safe for you. If you feel unwell, stop and seek medical help.
       </p>
@@ -144,7 +144,7 @@ export default function TermsPage() {
         <li>
           The <strong>discovery consultation</strong> is {LEGAL.CONSULT_PRICE}{" "}
           for a ~45-minute online session via WhatsApp, where we map your
-          lifestyle, health, habits and goals.
+          health, habits and goals.
         </li>
         <li>
           <strong>Monthly Coaching</strong> and <strong>Online Plan</strong>{" "}
@@ -177,7 +177,7 @@ export default function TermsPage() {
       </h2>
       <ul>
         <li>
-          Give me honest, accurate information about your health, lifestyle and
+          Give me honest, accurate information about your health, habits and
           goals.
         </li>
         <li>
