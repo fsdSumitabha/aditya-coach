@@ -60,9 +60,9 @@ const serviceSchema = {
   "@type": "Service",
   "@id": `${SITE_ORIGIN}/book#service`,
   name: "Transformation Audit",
-  serviceType: "Men's lifestyle transformation audit",
+  serviceType: "Men's health transformation audit",
   description:
-    "A one-to-one Transformation Audit held online on WhatsApp with men's lifestyle coach Aditya Kumar Upadhyay — a personal assessment of where you stand, the gaps holding you back, and the coaching path he recommends.",
+    "A one-to-one Transformation Audit held online on WhatsApp with men's health coach Aditya Kumar Upadhyay — a personal assessment of where you stand, the gaps holding you back, and the coaching path he recommends.",
   url: `${SITE_ORIGIN}/book`,
   provider: { "@id": `${SITE_ORIGIN}/#business` },
   areaServed: "Worldwide",

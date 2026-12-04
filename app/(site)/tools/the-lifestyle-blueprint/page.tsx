@@ -14,7 +14,7 @@ import { Prose, DocImage } from "@/components/tools/blueprint/Blocks";
 import { META, INTRO, PULL_QUOTE, CHANGES, START, FINAL, COLOPHON, } from "@/components/tools/blueprint/content";
 
 // ============================================================
-// /tools/the-lifestyle-blueprint — "The Lifestyle Blueprint Starter Edition"
+// /tools/the-lifestyle-blueprint — "The Health Blueprint Starter Edition"
 // The Blueprint as a full on-site reading experience: the author's verbatim
 // document, rendered in the site's atelier-at-night language — cover hero,
 // a reading-progress bar + scroll-spy chapter rail, ten changes that draw in
@@ -23,9 +23,9 @@ import { META, INTRO, PULL_QUOTE, CHANGES, START, FINAL, COLOPHON, } from "@/com
 // ============================================================
 
 const TITLE =
-  "The Lifestyle Blueprint Starter Edition | 10 Changes That Rebuild a Man";
+  "The Health Blueprint Starter Edition | 10 Changes That Rebuild a Man";
 const DESCRIPTION =
-  "The Lifestyle Blueprint Starter Edition by Aditya Kumar Upadhyay — 10 lifestyle changes that rebuild a man completely: mornings, sleep, protein, sugar, movement, water, stress, gut, supplements and identity.";
+  "The Health Blueprint Starter Edition by Aditya Kumar Upadhyay — 10 health changes that rebuild a man completely: mornings, sleep, protein, sugar, movement, water, stress, gut, supplements and identity.";
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
@@ -41,7 +41,7 @@ const blueprintSchema = [
     "@type": "Article",
     "@id": `${SITE_ORIGIN}/tools/the-lifestyle-blueprint#article`,
     headline:
-      "The Lifestyle Blueprint Starter Edition — 10 Changes That Rebuild a Man",
+      "The Health Blueprint Starter Edition — 10 Changes That Rebuild a Man",
     description: DESCRIPTION,
     url: `${SITE_ORIGIN}/tools/the-lifestyle-blueprint`,
     isAccessibleForFree: true,
@@ -100,12 +100,12 @@ export default function LifestyleBlueprintPage() {
               {META.subtitle}
             </Reveal>
 
-            {/* cover artwork — branded placeholder, swap for the real cover */}
+            {/* cover artwork — the same cover /tools shows for this download */}
             <Reveal delayMs={240} className="reveal-scale mx-auto mt-10 max-w-[300px]">
               <Image
                 src={META.coverImage.src}
-                width={900}
-                height={1200}
+                width={1024}
+                height={1280}
                 alt={META.coverImage.alt}
               />
             </Reveal>

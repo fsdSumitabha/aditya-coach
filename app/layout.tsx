@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Rebuild your body, mind and confidence. Men's lifestyle and transformation coaching in Kolkata and worldwide online.",
+    "Rebuild your body, mind and confidence. Men's health and transformation coaching in Kolkata and worldwide online.",
   applicationName: SITE_NAME,
   icons: {
     // explicit metadata URLs don't get basePath'd automatically

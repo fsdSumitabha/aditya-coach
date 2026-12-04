@@ -9,7 +9,7 @@ import { SITE_ORIGIN, pageMetadata } from "@/lib/site";
 
 const TITLE = "Free Tools for Men | Calorie Calculator & Blueprint";
 const DESCRIPTION =
-  "Free lifestyle blueprint, fat-loss training split, personality audit and a calorie calculator that shows how much a man should really be eating."; /* [review] 146 chars */
+  "Free health blueprint, fat-loss training split, personality audit and a calorie calculator that shows how much a man should really be eating."; /* [review] 141 chars */
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
@@ -88,7 +88,7 @@ export default function ToolsPage() {
           <Reveal delayMs={200} className="mt-6">
             {/* [review] micro-nav anchor chips */}
             <nav aria-label="Free tools on this page" className="flex flex-wrap justify-center gap-2.5" >
-              <a href="#blueprint" className={chipClass}> Lifestyle Blueprint Starter Edition </a>
+              <a href="#blueprint" className={chipClass}> Health Blueprint Starter Edition </a>
             </nav>
           </Reveal>
 
@@ -110,7 +110,7 @@ export default function ToolsPage() {
         </div>
       </section>
 
-      {/* ---- 2. LEAD MAGNET 1 — The Lifestyle Blueprint Starter Edition ---- */}
+      {/* ---- 2. LEAD MAGNET 1 — The Health Blueprint Starter Edition ---- */}
       <section
         id="blueprint"
         className="bg-alt cv-auto border-t border-hairline-soft"
@@ -118,10 +118,10 @@ export default function ToolsPage() {
         <div className="container-site section">
           <Reveal className="max-w-[720px] mx-auto">
             <LeadMagnetCard
-              title="The Lifestyle Blueprint Starter Edition"
-              description="10 lifestyle changes that rebuild a man completely — body, mind and hormones. Start tonight."
+              title="The Health Blueprint Starter Edition"
+              description="10 health changes that rebuild a man completely — body, mind and hormones. Start tonight."
               imageLabel="IMG-BLUEPRINT"
-              imageAlt="Cover of the free Lifestyle Blueprint Starter Edition PDF"
+              imageAlt="Cover of the free Health Blueprint Starter Edition PDF"
               source="tools-blueprint"
               resource="lifestyle-blueprint"
               imageSrc="/aditya/starter_edition.jpg"
@@ -129,7 +129,7 @@ export default function ToolsPage() {
               pdfLabel={"Open the Blueprint now" /* [review] */}
               buttonLabel={"Send Me the Blueprint" /* [review] */}
               successBody={
-                "Your Lifestyle Blueprint Starter Edition has been emailed to you." /* [review] */
+                "Your Health Blueprint Starter Edition has been emailed to you." /* [review] */
               }
             />
           </Reveal>

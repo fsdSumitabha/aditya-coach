@@ -4,7 +4,7 @@ import Reveal from "@/components/Reveal";
 import { METHOD_STEPS as TIERS } from "@/components/method/method-steps";
 
 /**
- * The Complete Rebuild as one plain column of layers, widest first: Lifestyle
+ * The Complete Rebuild as one plain column of layers, widest first: Health
  * at the top (100%) narrowing to Presence at the bottom (40%).
  *
  * Each box carries its own copy — no hover state, no side panel, no pinned

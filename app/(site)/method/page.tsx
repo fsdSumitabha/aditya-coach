@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   title: "The Right Order of Change | Method for Men",
   description:
     // [review] — natural men's-transformation keywords, five-step framing
-    "The Complete Rebuild for men: lifestyle, body, nutrition, performance, then presence — built in the exact order that makes change last. Aditya's men's transformation method.",
+    "The Complete Rebuild for men: health, body, nutrition, performance, then presence — built in the exact order that makes change last. Aditya's men's transformation method.",
   path: "/method",
   ogImage: OG_METHOD_IMG,
 });
@@ -32,7 +32,7 @@ const howToSchema = {
   "@type": "HowTo",
   name: "The Complete Rebuild — The Right Order of Change",
   description:
-    "Lifestyle, then body, then nutrition, then performance, then presence — the exact order Aditya uses to build change in men that actually lasts.",
+    "Health, then body, then nutrition, then performance, then presence — the exact order Aditya uses to build change in men that actually lasts.",
   // The steps now live inside the pinned stack's detail panel, so there is no
   // per-step anchor to point at — the schema describes the page as a whole.
   step: METHOD_STEPS.map((s, i) => ({
@@ -46,7 +46,7 @@ const howToSchema = {
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  serviceType: "Men's Lifestyle Coaching",
+  serviceType: "Men's Health Coaching",
   provider: { "@id": `${SITE_ORIGIN}/#person` },
   areaServed: { "@type": "City", name: "Kolkata" },
   serviceArea: { "@type": "AdministrativeArea", name: "Worldwide (online)" },
@@ -67,7 +67,7 @@ export default function MethodPage() {
     <>
       <JsonLd data={[howToSchema, serviceSchema, breadcrumbSchema]} />
 
-      {/* ============ 3. FOUNDATION-STACK VISUAL (pyramid: Presence narrowest on top → Lifestyle widest at the bottom) ============ */}
+      {/* ============ 3. FOUNDATION-STACK VISUAL (pyramid: Presence narrowest on top → Health widest at the bottom) ============ */}
       <section
         id="foundation-stack"
         className="border-y border-hairline-soft bg-alt"
@@ -76,7 +76,7 @@ export default function MethodPage() {
         <h1 className="sr-only">The Right Order of Change.</h1>
         {/* Real-text equivalent for assistive tech — the stack below is decorative */}
         <p className="sr-only">
-          The Complete Rebuild, in order: Lifestyle first, then Body, then
+          The Complete Rebuild, in order: Health first, then Body, then
           Nutrition, then Performance, with Presence last.
         </p>
         {/* The five layers, widest last — each box carries its own copy */}
@@ -86,7 +86,7 @@ export default function MethodPage() {
       {/* Decorative ticker — verbatim layer labels closing the stack scene */}
       <div className="border-b border-hairline-soft bg-void py-6 md:py-8">
         <Marquee
-          items={["Lifestyle", "Body", "Nutrition", "Performance", "Presence"]}
+          items={["Health", "Body", "Nutrition", "Performance", "Presence"]}
           speedS={34}
         />
       </div>
@@ -134,7 +134,7 @@ export default function MethodPage() {
             className="thread-h sd-draw mx-auto mb-8 w-full max-w-[88ch]"
           />
           <p className="type-small mx-auto max-w-[88ch] text-center text-muted">
-            Aditya is a lifestyle coach, not a doctor or registered dietitian.
+            Aditya is a health coach, not a doctor or registered dietitian.
             This method is general guidance, not medical advice, and individual
             results vary. Any medical step is taken only under a qualified
             physician. Consult a doctor before changing your health, diet or

@@ -26,7 +26,7 @@ export const personSchema = {
     addressCountry: "IN",
   },
   knowsAbout: [
-    "lifestyle transformation",
+    "men's health",
     "men's fitness",
     "nutrition coaching",
     "habit change",

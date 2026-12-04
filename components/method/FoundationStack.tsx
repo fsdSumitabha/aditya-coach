@@ -6,7 +6,7 @@ import { METHOD_STEPS as STEPS } from "@/components/method/method-steps";
 
 /**
  * The page's showpiece: one full-bleed, sticky-pinned scene where the Complete
- * Rebuild assembles bottom-up (Lifestyle first → Presence last) as the user
+ * Rebuild assembles bottom-up (Health first → Presence last) as the user
  * scrolls through the tall wrapper. Scroll-linked scrubbing so the motion feels
  * physical.
  *
@@ -27,7 +27,7 @@ import { METHOD_STEPS as STEPS } from "@/components/method/method-steps";
  *   scene — see components/method/method-steps.ts.
  */
 
-// Rendered as a pyramid: Presence at the top (narrowest) down to Lifestyle at
+// Rendered as a pyramid: Presence at the top (narrowest) down to Health at
 // the bottom (widest, the foundation). METHOD_STEPS stays in logical 01 → 05
 // order — the page builds its HowTo schema from it — so the view reverses a
 // copy rather than the source.
@@ -88,7 +88,7 @@ export default function FoundationStack() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const N = tiers.length;
-    // Each tier gets a scrub window; Lifestyle leads, Presence lands last.
+    // Each tier gets a scrub window; Health leads, Presence lands last.
     const step = 0.15;
     const dur = 0.34;
 
@@ -97,7 +97,7 @@ export default function FoundationStack() {
       for (let i = 0; i < N; i++) {
         const el = tiers[i];
         // Rendered top→bottom, so the bottom band is the first to seat:
-        // Lifestyle(i=N-1) → first; Presence(i=0) → last.
+        // Health(i=N-1) → first; Presence(i=0) → last.
         const k = N - 1 - i;
         // The base layer is never animated away: the scene must never open on
         // an empty screen, and "the foundation is already there" is the point.

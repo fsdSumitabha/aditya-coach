@@ -33,16 +33,16 @@ export const blogAuthor = {
     src: `${BASE}/aditya/aditya_portrait.jpg`, /* TODO: replace */
     w: 160,
     h: 160,
-    alt: "Aditya Kumar Upadhyay, men's lifestyle coach in Kolkata" /* [review] */,
+    alt: "Aditya Kumar Upadhyay, men's health coach in Kolkata" /* [review] */,
   },
 };
 
 export const posts: PostMeta[] = [
   {
     slug: "lifestyle-first-why-most-diets-fail-men",
-    category: "Lifestyle",
-    title: "Fix Your Lifestyle First: Why Most Diets Fail Men.",
-    seoTitle: "Why Most Diets Fail Men (Fix Lifestyle First)",
+    category: "Health",
+    title: "Fix Your Health First: Why Most Diets Fail Men.",
+    seoTitle: "Why Most Diets Fail Men (Fix Health First)",
     metaDescription:
       "Most men diet before fixing how they live. That's why it never lasts. Here's the right order of change for real transformation.",
     excerpt:

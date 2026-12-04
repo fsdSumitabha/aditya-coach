@@ -47,7 +47,7 @@ export const LEGAL = {
   // ₹999 confirmed 6 Aug 2026. Supersedes ₹500 (29 Jul) and ₹2,000 (original brief).
   CONSULT_PRICE: "₹999", // display string
   CONSULT_PRICE_INR: 999, // numeric — for schema price, CountUp, payment paise (×100)
-  LAST_UPDATED: "6 August 2026", // render human-readable
+  LAST_UPDATED: "4 December 2026", // render human-readable
   EFFECTIVE_DATE: "9 July 2026" /* [review] set to the actual launch date before go-live */,
 };
 
@@ -124,8 +124,8 @@ export const CONSULT_INCLUDES = {
     "Your fee comes straight off your program price the day you join. An instant discount, not a promise.",
   /** Takeaway gift card handed over at the end of the call. */
   GIFT_CARD: "An instant gift card, yours at the end of the call.",
-  /** The Complete Lifestyle Blueprint, free with the audit. */
-  BLUEPRINT: "The Complete Lifestyle Blueprint. Free, and yours to keep.",
+  /** The Complete Health Blueprint, free with the audit. */
+  BLUEPRINT: "The Complete Health Blueprint. Free, and yours to keep.",
 };
 
 // ---- Refund facts ----

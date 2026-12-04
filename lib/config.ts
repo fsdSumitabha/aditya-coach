@@ -29,7 +29,7 @@ export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || ""; // TOD
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 // ---- Swappable asset constants (A10) ----
-export const BLUEPRINT_PDF = `${BASE_PATH}/downloads/lifestyle-blueprint.pdf`; /* TODO: replace with the real Lifestyle Blueprint PDF */
+export const BLUEPRINT_PDF = `${BASE_PATH}/downloads/lifestyle-blueprint.pdf`; /* TODO: replace with the real Health Blueprint PDF */
 export const SPLIT_PDF = `${BASE_PATH}/downloads/fat-loss-training-split.pdf`; /* TODO: replace with the real Fat Loss Training Split PDF */
 export const PERSONALITY_PDF = `${BASE_PATH}/downloads/personality-audit-blueprint.pdf`; /* TODO: replace with the real Personality Audit Blueprint PDF */
 export const OG_IMAGE = `${BASE_PATH}/og-image.jpg`; /* TODO: replace — 1200×630, <300KB, face + tagline */

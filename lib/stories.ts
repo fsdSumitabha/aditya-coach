@@ -7,6 +7,8 @@
 // Source copy: docs/client_story/client_0N_story.html. The first line of each
 // document is the story's title; the remaining lines are its three beats and
 // the disclaimer. Copy is VERBATIM — never reworded, reordered or trimmed.
+// One exception: "lifestyle factors" reads "daily factors" in client-01 and
+// client-04 (4 Dec 2026, "Health, not lifestyle" in AGENTS.md). [review]
 // It lives in this .ts module rather than in JSX so the typographic
 // apostrophes and em-dashes survive without HTML entities.
 //
@@ -99,7 +101,7 @@ export const stories: ClientStory[] = [
       },
       {
         label: CHANGED,
-        body: "We didn’t just rebuild his training and nutrition. We rebuilt the habits underneath the weight — sleep, recovery, and the lifestyle factors that support real energy and hormonal health. And we talked. About what was actually driving the stress, and what a straighter path looked like.",
+        body: "We didn’t just rebuild his training and nutrition. We rebuilt the habits underneath the weight — sleep, recovery, and the daily factors that support real energy and hormonal health. And we talked. About what was actually driving the stress, and what a straighter path looked like.",
       },
       {
         label: RESULT,
@@ -218,7 +220,7 @@ export const stories: ClientStory[] = [
       },
       {
         label: CHANGED,
-        body: "We rebuilt his training and nutrition from the ground up. A structured muscle-building protocol. Eating built around his actual schedule, not a generic plan off the internet. Habits that support real hormonal health — sleep, training load, recovery — the lifestyle factors that let a young man’s body do what it’s naturally capable of.",
+        body: "We rebuilt his training and nutrition from the ground up. A structured muscle-building protocol. Eating built around his actual schedule, not a generic plan off the internet. Habits that support real hormonal health — sleep, training load, recovery — the daily factors that let a young man’s body do what it’s naturally capable of.",
       },
       {
         label: RESULT,

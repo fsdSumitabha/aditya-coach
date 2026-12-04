@@ -386,7 +386,7 @@ export default function AuditFlow() {
         ) : step === 0 ? (
           <section className="aud-cover">
             <div className="aud-eyebrow">The Transformation Audit</div>
-            <h1 className="aud-title">Lifestyle &amp; Personality Transformation Audit</h1>
+            <h1 className="aud-title">Health &amp; Personality Transformation Audit</h1>
             <p className="aud-quote">
               &ldquo;The better I understand you, the better I can transform you.&rdquo;
             </p>
@@ -459,7 +459,7 @@ export default function AuditFlow() {
             <div className="aud-cover-foot">
               <b>Aditya Kumar Upadhyay</b>
               <span className="aud-dot" />
-              <span>Lifestyle &amp; Personality Coach</span>
+              <span>Health &amp; Personality Coach</span>
               <span className="aud-dot" />
               <a href={IG_URL} target="_blank" rel="noopener noreferrer">
                 <InstagramIcon />
@@ -476,7 +476,7 @@ export default function AuditFlow() {
           <>
             {/* The visible title lives on the cover; once the client is inside
                 the form the page still needs exactly one h1. */}
-            <h1 className="aud-sr">Lifestyle &amp; Personality Transformation Audit</h1>
+            <h1 className="aud-sr">Health &amp; Personality Transformation Audit</h1>
             <section className="aud-card" aria-labelledby={`aud-step-${current.n}`}>
               <div className="aud-head">
                 <div className="aud-badge">

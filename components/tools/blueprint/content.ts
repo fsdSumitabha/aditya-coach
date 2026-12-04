@@ -1,8 +1,12 @@
 // ============================================================
-// The Lifestyle Blueprint Starter Edition — document content (VERBATIM).
+// The Health Blueprint Starter Edition — document content (VERBATIM).
 // This is the author's own copy. The body text below must NOT be edited,
 // reworded, or "improved" — it is rendered exactly as written. Design and
 // animation live in the renderer components; the words live here.
+//
+// One exception, at the owner's instruction (4 Dec 2026): "lifestyle" became
+// "health" throughout. The emailed PDF (public/downloads/lifestyle-blueprint
+// .pdf) carries the same words — change one and you must change the other.
 // ============================================================
 
 export type Block =
@@ -34,15 +38,16 @@ export type Change = {
 };
 
 export const META = {
-  docTitle: "The Lifestyle Blueprint Starter Edition",
+  docTitle: "The Health Blueprint Starter Edition",
   author: "By Aditya Kumar Upadhyay",
-  subtitle: "10 Lifestyle Changes That Rebuild a Man Completely",
+  subtitle: "10 Health Changes That Rebuild a Man Completely",
   coverTag:
-    "Free Digital Product · Men's Lifestyle & Personality Coach · Kolkata, India",
+    "Free Digital Product · Men's Health & Personality Coach · Kolkata, India",
+  // The same cover /tools shows for this download. 1024x1280.
   coverImage: {
-    src: "/the-lifestyle-blueprint/cover-image.png",
+    src: "/aditya/starter_edition.jpg",
     label: "BLUEPRINT COVER",
-    alt: "Cover of The Lifestyle Blueprint Starter Edition — a premium, dark charcoal and gold digital guide for men, with the title 'The Lifestyle Blueprint Starter Edition' and author name Aditya Kumar Upadhyay in an elegant editorial layout",
+    alt: "Cover of The Health Blueprint Starter Edition — a black-and-white photograph of a lean, shirtless man drinking from a bottle, with the title in cream serif lettering inside a thin gold frame",
   },
 };
 
@@ -82,7 +87,7 @@ export const INTRO = {
     {
       t: "stack",
       tone: "strong",
-      items: ["Fix the lifestyle first.", "Everything else follows."],
+      items: ["Fix your health first.", "Everything else follows."],
     },
     { t: "h", text: "How to use this blueprint:" },
     {
@@ -94,7 +99,7 @@ export const INTRO = {
 
 /** The verbatim line the pinned showpiece pulls out of the intro. */
 export const PULL_QUOTE = {
-  lines: ["Fix the lifestyle first.", "Everything else follows."],
+  lines: ["Fix your health first.", "Everything else follows."],
 };
 
 export const CHANGES: Change[] = [
@@ -380,7 +385,7 @@ export const CHANGES: Change[] = [
           },
           {
             term: "Level 2 — Add this:",
-            body: "Strength training 3 to 4 times a week. Lifting weights builds muscle. Muscle burns fat 24 hours a day — not just during the workout. You cannot out-cardio a bad lifestyle. Build muscle and your body becomes a fat burning machine permanently.",
+            body: "Strength training 3 to 4 times a week. Lifting weights builds muscle. Muscle burns fat 24 hours a day — not just during the workout. You cannot out-cardio bad habits. Build muscle and your body becomes a fat burning machine permanently.",
           },
           {
             term: "Level 3 — The gym rule:",
@@ -418,7 +423,7 @@ export const CHANGES: Change[] = [
       {
         t: "stack",
         tone: "strong",
-        items: ["This is not a 30 day challenge.", "This is a lifestyle."],
+        items: ["This is not a 30 day challenge.", "This is your health."],
       },
     ],
   },
@@ -586,13 +591,13 @@ export const CHANGES: Change[] = [
         t: "callout",
         label: "Important note:",
         lines: [
-          "Supplements support a good lifestyle. They cannot replace one.",
+          "Supplements support good health habits. They cannot replace them.",
         ],
       },
       {
         t: "stack",
         items: [
-          "Fix your lifestyle first.",
+          "Fix your health first.",
           "Then your nutrition.",
           "Then add supplements as the final layer.",
           "This is the correct order. Always.",
@@ -766,7 +771,7 @@ export const FINAL = {
   image: {
     src: "/aditya/aditya_04.jpg",
     label: "ADITYA PORTRAIT",
-    alt: "Portrait of Aditya Kumar Upadhyay, men's lifestyle and personality coach in Kolkata, confident and composed in premium dark editorial styling",
+    alt: "Portrait of Aditya Kumar Upadhyay, men's health and personality coach in Kolkata, confident and composed in premium dark editorial styling",
   },
   blocks: [
     {
@@ -777,7 +782,7 @@ export const FINAL = {
     { t: "p", tone: "strong", text: "This is the foundation." },
     {
       t: "p",
-      text: "If you want to go deeper — if you want a complete lifestyle and personality transformation built specifically around your body, your goals and your life —",
+      text: "If you want to go deeper — if you want a complete health and personality transformation built specifically around your body, your goals and your life —",
     },
     { t: "p", tone: "strong", text: "I am here." },
     {
@@ -799,7 +804,7 @@ export const FINAL = {
 };
 
 export const COLOPHON = [
-  "© 2026 Aditya Kumar Upadhyay · Men's Lifestyle & Personality Coach",
+  "© 2026 Aditya Kumar Upadhyay · Men's Health & Personality Coach",
   "Instagram: @adityakumarupadhyay_",
   "Website: adityaupadhyay.com",
   "This document is free to share.",

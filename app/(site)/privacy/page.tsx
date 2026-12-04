@@ -86,11 +86,11 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Your main goal</strong> (fat loss, muscle gain, energy,
-          confidence, overall lifestyle change).
+          confidence, overall health).
         </li>
         <li>
-          <strong>Your intake answers</strong> &mdash; occupation, current
-          lifestyle, exercise routine, what has stopped you until now, and what
+          <strong>Your intake answers</strong> &mdash; occupation, current daily
+          habits, exercise routine, what has stopped you until now, and what
           success looks like for you. You provide these so I can build the
           right plan.
         </li>
@@ -108,7 +108,7 @@ export default function PrivacyPage() {
       </h2>
       <ul>
         <li>
-          To deliver the free tools you request (Lifestyle Blueprint Starter
+          To deliver the free tools you request (Health Blueprint Starter
           Edition, Training Split, calorie estimate).
         </li>
         <li>
@@ -311,8 +311,8 @@ export default function PrivacyPage() {
         11. A note on health information
       </h2>
       <p>
-        Your intake answers may describe your lifestyle, habits and goals. I am
-        a <strong>lifestyle coach, not a doctor or registered dietitian.</strong>{" "}
+        Your intake answers may describe your health, habits and goals. I am
+        a <strong>health coach, not a doctor or registered dietitian.</strong>{" "}
         I treat what you share as confidential and use it only to coach you.
         Nothing here is medical advice &mdash; always consult a qualified
         physician before making health, diet or exercise changes.

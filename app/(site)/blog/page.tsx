@@ -13,9 +13,9 @@ import { SITE_ORIGIN, pageMetadata } from "@/lib/site";
 
 // ---- A0. Per-page SEO (A6 verbatim) ----
 export const metadata: Metadata = pageMetadata({
-  title: "Blog | Lifestyle & Fitness Advice for Men | Kolkata",
+  title: "Blog | Health & Fitness Advice for Men | Kolkata",
   description:
-    "Direct, no-fluff articles on lifestyle, nutrition, sleep and discipline for men who want their drive and confidence back.",
+    "Direct, no-fluff articles on health, nutrition, sleep and discipline for men who want their drive and confidence back.",
   path: "/blog",
   ogType: "website",
   ogImage: "/img/og/blog-index.jpg" /* TODO: replace — 1200×630 OG image */,
@@ -36,7 +36,7 @@ const blogSchema = {
   name: "Articles for Men Who Want More.",
   url: `${SITE_ORIGIN}/blog`,
   description:
-    "Direct, no-fluff articles on lifestyle, nutrition, sleep and discipline for men who want their drive and confidence back.",
+    "Direct, no-fluff articles on health, nutrition, sleep and discipline for men who want their drive and confidence back.",
   publisher: {
     "@type": "Organization",
     name: "Aditya Kumar Upadhyay Coaching",
@@ -92,7 +92,7 @@ export default function BlogIndexPage() {
             className="type-lead mt-5 max-w-[60ch] text-secondary"
           >
             {
-              "No theory for the sake of theory. Direct, no-fluff writing on lifestyle, nutrition, sleep and discipline — for men who want their drive and confidence back. Read one. Then go do the work."
+              "No theory for the sake of theory. Direct, no-fluff writing on health, nutrition, sleep and discipline — for men who want their drive and confidence back. Read one. Then go do the work."
             }{" "}
             {/* [review] */}
           </Reveal>
@@ -139,7 +139,7 @@ export default function BlogIndexPage() {
             />
             <Reveal index={1}>
               <p className="type-lead mt-4 text-secondary">
-                10 lifestyle changes that rebuild a man completely — body, mind
+                10 health changes that rebuild a man completely — body, mind
                 and hormones. Start tonight.
               </p>
             </Reveal>
@@ -148,7 +148,7 @@ export default function BlogIndexPage() {
                 source="blog-index"
                 buttonLabel="Get My Free Blueprint"
                 pdfHref={BLUEPRINT_PDF}
-                pdfLabel="Download the Lifestyle Blueprint"
+                pdfLabel="Download the Health Blueprint"
                 successTitle="You're in." /* [review] */
                 successBody="Check your email — your blueprint is on the way." /* [review] */
               >

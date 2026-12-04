@@ -89,7 +89,7 @@ const BOOKING = {
 // card are not dropped from the page: the §4 payment block below states both
 // from CONSULT_INCLUDES.
 const CHECKOUT_POINTS = [
-  "We audit your lifestyle, health, and presence",
+  "We audit your health, habits, and presence",
   "You leave with exactly what to fix first",
 ];
 
@@ -923,7 +923,7 @@ export default function BookingFlow({ children }: { children: ReactNode }) {
                     <Reveal index={1}>
                       {/* [review] label + hint */}
                       <label htmlFor="bk2-lifestyle" className="field-label">
-                        Your current lifestyle
+                        Your current daily habits
                       </label>
                       <textarea
                         id="bk2-lifestyle"

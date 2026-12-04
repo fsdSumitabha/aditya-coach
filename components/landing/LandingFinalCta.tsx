@@ -6,7 +6,7 @@ import { LP_SECTION } from "@/components/landing/section";
 /**
  * §10 — the close (brief §9, "EXACT FINAL CTA").
  *
- * One statement, one button, nothing else. The Free Lifestyle Blueprint is
+ * One statement, one button, nothing else. The Free Health Blueprint is
  * deliberately NOT offered here: the visitor clicked an ad for the Audit, and
  * a cheaper exit placed immediately before a purchase takes the sale instead
  * of supporting it (brief §9, "For the Meta Ads landing page").

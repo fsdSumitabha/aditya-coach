@@ -187,7 +187,7 @@ export function bookingIntakeNotification(
 
   const fields: [string, string][] = [
     ["What he does", intake.occupation],
-    ["Current lifestyle", intake.lifestyle],
+    ["Current daily habits", intake.lifestyle],
     ["Current training", intake.training],
     ["What's stopped him", intake.blocker],
     ["Success in 3–6 months", intake.success],

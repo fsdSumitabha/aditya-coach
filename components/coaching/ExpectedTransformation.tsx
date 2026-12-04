@@ -69,7 +69,7 @@ export default function ExpectedTransformation() {
 
         <Reveal delayMs={200}>
           <p className="type-caption text-muted mt-10 text-center">
-            Individual results vary. Aditya is a lifestyle coach, not a doctor or
+            Individual results vary. Aditya is a health coach, not a doctor or
             registered dietitian — see the disclaimer in the footer.
           </p>
         </Reveal>

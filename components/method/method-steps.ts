@@ -15,9 +15,9 @@ import {
  * `body` is VERBATIM copy — do not alter. Depth lines are in Aditya's voice
  * and carry [review] tags for the owner's audit.
  *
- * This array stays in LOGICAL order, 01 Lifestyle → 05 Presence (the HowTo
+ * This array stays in LOGICAL order, 01 Health → 05 Presence (the HowTo
  * schema reads it directly). FoundationStack renders a reversed copy as a
- * pyramid: Presence at the top (40%) widening down to Lifestyle at the bottom
+ * pyramid: Presence at the top (40%) widening down to Health at the bottom
  * (100%) — the foundation carries everything above it.
  */
 export type MethodStep = {
@@ -37,7 +37,7 @@ export const METHOD_STEPS: MethodStep[] = [
   {
     id: "step-1",
     num: "01",
-    name: "LIFESTYLE",
+    name: "HEALTH",
     Icon: ICON_STEP1,
     label: "The Foundation" /* [review] */,
     body: "Fix how you live.", // VERBATIM
